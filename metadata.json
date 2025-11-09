@@ -1,0 +1,5 @@
+{
+  "name": "Rota Inteligente: Otimização de Entregas",
+  "description": "Uma aplicação web que utiliza a API Gemini para otimizar rotas de entrega para uma empresa de delivery de alimentos, resolvendo o problema do caixeiro viajante e agrupando entregas com algoritmos de IA.",
+  "requestFramePermissions": []
+}
